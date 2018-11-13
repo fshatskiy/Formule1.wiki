@@ -2,9 +2,15 @@
 
 # Projet OS : 
 
-__Aymeric Ponjee
-__Zita Almasy 
-__Filipp Shatskiy
+***
+
+_Aymeric Ponjee_
+
+_Zita Almasy_
+
+_Filipp Shatskiy_
+
+***
 
 
 
