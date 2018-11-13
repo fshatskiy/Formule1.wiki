@@ -1,6 +1,6 @@
-### Travail de groupe 
+# Travail de groupe 
 
-# Projet OS : 
+## Projet OS : 
 
 ***
 
@@ -13,5 +13,4 @@ _Filipp Shatskiy_
 ***
 
 
-
-2TL2 
+****2TL2 
